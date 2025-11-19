@@ -1,0 +1,274 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center all content horizontally */
+}
+
+/* ===========================
+   HEADER
+=========================== */
+header {
+    width: 100%;
+    background: linear-gradient(90deg, #0a0a23, #1d1d42);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+header .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 20px;
+    font-weight: 500;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover,
+nav a.active {
+    background: rgba(255,255,255,0.2);
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {
+    height: 80vh;
+    width: 100%;
+    background: linear-gradient(to right, #1d1d42, #3a3a7e);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    animation: slideInDown 1s ease-out;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.hero .btn {
+    background: white;
+    color: #1d1d42;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero .btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* ===========================
+   SECTIONS
+=========================== */
+.section {
+    background: white;
+    padding: 60px 20px;
+    margin: 40px 0;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #1d1d42;
+}
+
+.section p,
+.section ul {
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+/* ===========================
+   CARDS
+=========================== */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+.btn {
+    display: inline-block;
+    background: #1d1d42;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #3a3a7e;
+    transform: translateY(-3px);
+}
+
+/* ===========================
+   FORMS
+=========================== */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+form input:focus, form textarea:focus {
+    border-color: #1d1d42;
+    box-shadow: 0 0 10px rgba(29,29,66,0.3);
+    outline: none;
+}
+
+form button {
+    width: auto;
+    padding: 12px 25px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+    background: #0a0a23;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes fadeInUp {
+    from {opacity:0; transform: translateY(20px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+@keyframes slideInDown {
+    from {opacity:0; transform: translateY(-30px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+@media(max-width:768px){
+    .hero h2 {
+        font-size: 2.2rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    nav {
+        margin-top: 10px;
+    }
+}
+
